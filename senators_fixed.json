@@ -1,0 +1,181 @@
+[ {
+  "Name" : "CATHY GIESSEL",
+  "Title" : "Senator",
+  "Position" : "E",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 121, Juneau, AK 99801",
+  "Phone" : "907-465-4843",
+  "Email" : "Senator.Cathy.Giessel@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=gie"
+}, {
+  "Name" : "GARY STEVENS",
+  "Title" : "Senator",
+  "Position" : "C",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 111, Juneau, AK 99801",
+  "Phone" : "907-465-4925",
+  "Email" : "Senator.Gary.Stevens@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=stg"
+}, {
+  "Name" : "MIKE SHOWER",
+  "Title" : "Senator",
+  "Position" : "O",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 9, Juneau, AK 99801",
+  "Phone" : "907-465-6600",
+  "Email" : "Senator.Mike.Shower@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=sho"
+}, {
+  "Name" : "JESSE BJORKMAN",
+  "Title" : "Senator",
+  "Position" : "D",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 427, Juneau, AK 99801",
+  "Phone" : "907-465-2828",
+  "Email" : "Senator.Jesse.Bjorkman@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=bjk"
+}, {
+  "Name" : "MATT CLAMAN",
+  "Title" : "Senator",
+  "Position" : "H",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 429, Juneau, AK 99801",
+  "Phone" : "907-465-4919",
+  "Email" : "Senator.Matt.Claman@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=cla"
+}, {
+  "Name" : "MIKE CRONK",
+  "Title" : "Senator",
+  "Position" : "R",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 419, Juneau, AK 99801",
+  "Phone" : "907-465-4527",
+  "Email" : "Senator.Mike.Cronk@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=crn"
+}, {
+  "Name" : "FORREST DUNBAR",
+  "Title" : "Senator",
+  "Position" : "J",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 125, Juneau, AK 99801",
+  "Phone" : "907-465-6944",
+  "Email" : "Senator.Forrest.Dunbar@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=dnb"
+}, {
+  "Name" : "ELVI GRAY-JACKSON",
+  "Title" : "Senator",
+  "Position" : "G",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 30, Juneau, AK 99801",
+  "Phone" : "907-465-4930",
+  "Email" : "Senator.Elvi.Gray-Jackson@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=gra"
+}, {
+  "Name" : "LYMAN HOFFMAN",
+  "Title" : "Senator",
+  "Position" : "S",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 518, Juneau, AK 99801",
+  "Phone" : "907-465-4453",
+  "Email" : "Senator.Lyman.Hoffman@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=hof"
+}, {
+  "Name" : "SHELLEY HUGHES",
+  "Title" : "Senator",
+  "Position" : "M",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 11, Juneau, AK 99801",
+  "Phone" : "907-465-3743",
+  "Email" : "Senator.Shelley.Hughes@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=hus"
+}, {
+  "Name" : "JAMES KAUFMAN",
+  "Title" : "Senator",
+  "Position" : "F",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 510, Juneau, AK 99801",
+  "Phone" : "907-465-4949",
+  "Email" : "Senator.James.Kaufman@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=kau"
+}, {
+  "Name" : "SCOTT KAWASAKI",
+  "Title" : "Senator",
+  "Position" : "P",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 119, Juneau, AK 99801",
+  "Phone" : "907-465-3466",
+  "Email" : "Senator.Scott.Kawasaki@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=kaw"
+}, {
+  "Name" : "JESSE KIEHL",
+  "Title" : "Senator",
+  "Position" : "B",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 514, Juneau, AK 99801",
+  "Phone" : "907-465-4947",
+  "Email" : "Senator.Jesse.Kiehl@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=kie"
+}, {
+  "Name" : "KELLY MERRICK",
+  "Title" : "Senator",
+  "Position" : "L",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 504, Juneau, AK 99801",
+  "Phone" : "907-465-3777",
+  "Email" : "Senator.Kelly.Merrick@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=mrr"
+}, {
+  "Name" : "ROBERT MYERS",
+  "Title" : "Senator",
+  "Position" : "Q",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 7, Juneau, AK 99801",
+  "Phone" : "907-465-3719",
+  "Email" : "Senator.Robert.Myers@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=mye"
+}, {
+  "Name" : "DONALD OLSON",
+  "Title" : "Senator",
+  "Position" : "T",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 508, Juneau, AK 99801",
+  "Phone" : "907-465-3707",
+  "Email" : "Senator.Donald.Olson@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=ols"
+}, {
+  "Name" : "BERT STEDMAN",
+  "Title" : "Senator",
+  "Position" : "A",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 516, Juneau, AK 99801",
+  "Phone" : "907-465-3873",
+  "Email" : "Senator.Bert.Stedman@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=smn"
+}, {
+  "Name" : "LÖKI TOBIN",
+  "Title" : "Senator",
+  "Position" : "I",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 115, Juneau, AK 99801",
+  "Phone" : "907-465-3704",
+  "Email" : "Senator.Loki.Tobin@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=tob"
+}, {
+  "Name" : "BILL WIELECHOWSKI",
+  "Title" : "Senator",
+  "Position" : "K",
+  "Party" : "Democrat",
+  "Address" : "State Capitol Room 103, Juneau, AK 99801",
+  "Phone" : "907-465-2435",
+  "Email" : "Senator.Bill.Wielechowski@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=wie"
+}, {
+  "Name" : "ROBERT YUNDT",
+  "Title" : "Senator",
+  "Position" : "N",
+  "Party" : "Republican",
+  "Address" : "State Capitol Room 417, Juneau, AK 99801",
+  "Phone" : "907-465-3878",
+  "Email" : "Senator.Robert.Yundt@akleg.gov",
+  "URL" : "http://www.akleg.gov/basis/Member/Detail/34?code=yun"
+} ]
